@@ -1,0 +1,15 @@
+C:\Users\vshva\OneDrive\Desktop\ІПЗ універ йоу йоу\2 КУРС\2 семестр\Конструювання програмного забезпечення\lab04\lighthtml\bin\Debug\net10.0\lighthtml.exe
+C:\Users\vshva\OneDrive\Desktop\ІПЗ універ йоу йоу\2 КУРС\2 семестр\Конструювання програмного забезпечення\lab04\lighthtml\bin\Debug\net10.0\lighthtml.deps.json
+C:\Users\vshva\OneDrive\Desktop\ІПЗ універ йоу йоу\2 КУРС\2 семестр\Конструювання програмного забезпечення\lab04\lighthtml\bin\Debug\net10.0\lighthtml.runtimeconfig.json
+C:\Users\vshva\OneDrive\Desktop\ІПЗ універ йоу йоу\2 КУРС\2 семестр\Конструювання програмного забезпечення\lab04\lighthtml\bin\Debug\net10.0\lighthtml.dll
+C:\Users\vshva\OneDrive\Desktop\ІПЗ універ йоу йоу\2 КУРС\2 семестр\Конструювання програмного забезпечення\lab04\lighthtml\bin\Debug\net10.0\lighthtml.pdb
+C:\Users\vshva\OneDrive\Desktop\ІПЗ універ йоу йоу\2 КУРС\2 семестр\Конструювання програмного забезпечення\lab04\lighthtml\obj\Debug\net10.0\lighthtml.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\vshva\OneDrive\Desktop\ІПЗ універ йоу йоу\2 КУРС\2 семестр\Конструювання програмного забезпечення\lab04\lighthtml\obj\Debug\net10.0\lighthtml.AssemblyInfoInputs.cache
+C:\Users\vshva\OneDrive\Desktop\ІПЗ універ йоу йоу\2 КУРС\2 семестр\Конструювання програмного забезпечення\lab04\lighthtml\obj\Debug\net10.0\lighthtml.AssemblyInfo.cs
+C:\Users\vshva\OneDrive\Desktop\ІПЗ універ йоу йоу\2 КУРС\2 семестр\Конструювання програмного забезпечення\lab04\lighthtml\obj\Debug\net10.0\lighthtml.csproj.CoreCompileInputs.cache
+C:\Users\vshva\OneDrive\Desktop\ІПЗ універ йоу йоу\2 КУРС\2 семестр\Конструювання програмного забезпечення\lab04\lighthtml\obj\Debug\net10.0\lighthtml.sourcelink.json
+C:\Users\vshva\OneDrive\Desktop\ІПЗ універ йоу йоу\2 КУРС\2 семестр\Конструювання програмного забезпечення\lab04\lighthtml\obj\Debug\net10.0\lighthtml.dll
+C:\Users\vshva\OneDrive\Desktop\ІПЗ універ йоу йоу\2 КУРС\2 семестр\Конструювання програмного забезпечення\lab04\lighthtml\obj\Debug\net10.0\refint\lighthtml.dll
+C:\Users\vshva\OneDrive\Desktop\ІПЗ універ йоу йоу\2 КУРС\2 семестр\Конструювання програмного забезпечення\lab04\lighthtml\obj\Debug\net10.0\lighthtml.pdb
+C:\Users\vshva\OneDrive\Desktop\ІПЗ універ йоу йоу\2 КУРС\2 семестр\Конструювання програмного забезпечення\lab04\lighthtml\obj\Debug\net10.0\lighthtml.genruntimeconfig.cache
+C:\Users\vshva\OneDrive\Desktop\ІПЗ універ йоу йоу\2 КУРС\2 семестр\Конструювання програмного забезпечення\lab04\lighthtml\obj\Debug\net10.0\ref\lighthtml.dll
